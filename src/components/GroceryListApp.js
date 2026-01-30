@@ -5,7 +5,6 @@ import ViewItemModal from './ViewItemModal';
 import DeleteConfirmModal from './DeleteConfirmModal';
 import Notification from './Notification';
 import Header from './Header';
-import { ShoppingCart } from 'lucide-react';
 import '../styles/GroceryListApp.css';
 
 const GroceryListApp = () => {
